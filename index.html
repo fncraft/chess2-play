@@ -8,7 +8,7 @@
 <script type="module">
 import init, * as bindings from './danmaku-8752b06aca7ac5e6.js';
 
-const wasm = await init({ module_or_path: './danmaku-fc5cfa429cd0ba32_bg.wasm' });
+const wasm = await init({ module_or_path: './danmaku-c9fbab8e45c9f58a_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -21,6 +21,6 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
     canvas { display: block; width: 100vw; height: 100vh; outline: none; }
   </style>
-<link rel="modulepreload" href="./danmaku-8752b06aca7ac5e6.js" crossorigin="anonymous" integrity="sha384-EKCk8nx38IIKWv9HRWSsC+WA4qSXhV5SQtiz8IeWgX36PO3Cb4Tdy3KPY7C/bgv9"><link rel="preload" href="./danmaku-fc5cfa429cd0ba32_bg.wasm" crossorigin="anonymous" integrity="sha384-1BiCc+MX66NpN4Tz4lLDtQC3E+aQZMBmFGEitjpRBA+QVVcvjH6GcXlF29w4JKAv" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./danmaku-8752b06aca7ac5e6.js" crossorigin="anonymous" integrity="sha384-EKCk8nx38IIKWv9HRWSsC+WA4qSXhV5SQtiz8IeWgX36PO3Cb4Tdy3KPY7C/bgv9"><link rel="preload" href="./danmaku-c9fbab8e45c9f58a_bg.wasm" crossorigin="anonymous" integrity="sha384-sYTOBLS6bxz71PhkDTQ7KljXvzylxZgieP0w2us2zw9+l/VefLukleA/mGDuLk4C" as="fetch" type="application/wasm"></head>
 <body></body>
 </html>
